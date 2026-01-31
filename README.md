@@ -1,5 +1,6 @@
 # 🎬 Movie Recommender System
 
+
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
 ![Heroku](https://img.shields.io/badge/Deployed-Heroku-purple)
@@ -20,16 +21,23 @@ https://movie-recommendator-eab5e0de6981.herokuapp.com
 ## 📸 Screenshots
 
 ### Home Page
+
+```bash
 ![Home Page](screenshots/Screenshot 2026-01-31 at 22.30.23.png)
+```
 
 ### Recommendations View
+```bash
 ![Recommendations](screenshots/Screenshot 2026-01-31 at 22.34.29.png)
 ![Recommendations](screenshots/Screenshot 2026-01-31 at 22.32.25.png)
 ![Recommendations](screenshots/Screenshot 2026-01-31 at 22.32.58.png)
-
+```
 
 ### Deployed App
+
+```bash
 ![Deployed App](screenshots/Screenshot 2026-01-31 at 22.30.04.png)
+```
 
 # 🏗️ Architecture Diagram
 
